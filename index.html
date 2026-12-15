@@ -20,17 +20,18 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/kumbh-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/readex-pro.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme:light)").matches?"light":"dark";document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name=theme-color]').content="#F8F4ED"})()</script>
 <link rel="stylesheet" href="/assets/style.css">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"السدو | Sadu","alternateName":["Sadu","السدو"],"url":"https://alsadu.co/","logo":"https://alsadu.co/assets/img/logo-stacked-color.svg","image":"https://alsadu.co/assets/img/og-image.png","email":"support@alsadu.co","telephone":"+966550031480","areaServed":"SA","parentOrganization":{"@type":"Organization","@id":"https://kzarco.com/#org","name":"Al Khazina Al Riyadiyah","alternateName":"KZARCO","url":"https://kzarco.com/"}}</script>
 </head>
 <body>
-<canvas id="bg" aria-hidden="true"></canvas>
+<div class="bgart" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><path d="M1680 110 H1260 A90 90 0 0 0 1260 290 H1680"/><path class="a" d="M1680 0 H1260 A200 200 0 0 0 1260 400 H1680"/><path d="M1680 -110 H1260 A310 310 0 0 0 1260 510 H1680"/><path d="M1680 -220 H1260 A420 420 0 0 0 1260 620 H1680"/><path class="a" d="M1680 -330 H1260 A530 530 0 0 0 1260 730 H1680"/><path d="M1680 -440 H1260 A640 640 0 0 0 1260 840 H1680"/><path d="M1680 -550 H1260 A750 750 0 0 0 1260 950 H1680"/><path class="a" d="M1680 -660 H1260 A860 860 0 0 0 1260 1060 H1680"/><path d="M-240 630 H180 A90 90 0 0 1 180 810 H-240"/><path d="M-240 520 H180 A200 200 0 0 1 180 920 H-240"/><path class="a" d="M-240 410 H180 A310 310 0 0 1 180 1030 H-240"/><path d="M-240 300 H180 A420 420 0 0 1 180 1140 H-240"/><path d="M-240 190 H180 A530 530 0 0 1 180 1250 H-240"/><path class="a" d="M-240 80 H180 A640 640 0 0 1 180 1360 H-240"/><path d="M-240 -30 H180 A750 750 0 0 1 180 1470 H-240"/><path d="M-240 -140 H180 A860 860 0 0 1 180 1580 H-240"/></svg></div>
 <a class="skip" href="#main"><span class="ar">تخطَّ إلى المحتوى</span><span class="en">Skip to content</span></a>
 
 <header class="top" id="top">
   <div class="wrap bar">
-    <a class="brand" href="#home" aria-label="السدو Sadu"><img src="/assets/img/logo-horizontal-cream.svg" alt="السدو Sadu" width="132" height="44"></a>
+    <a class="brand" href="#home" aria-label="السدو Sadu"><img class="lg-d" src="/assets/img/logo-horizontal-cream.svg" alt="السدو Sadu" width="132" height="44"><img class="lg-l" src="/assets/img/logo-horizontal-color.svg" alt="السدو Sadu" width="132" height="44"></a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="nav"><span class="ar">القائمة</span><span class="en">Menu</span></button>
     <nav id="nav" class="nav" aria-label="main">
       <a href="#home"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
@@ -39,6 +40,7 @@
       <a href="#why"><span class="ar">لماذا السدو</span><span class="en">Why Sadu</span></a>
       <a href="#contact"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a>
       <a class="shoptab" id="shoptab" href="#shop"><span class="ar">المتجر</span><span class="en">Shop</span><i class="soon"><span class="ar">قريباً</span><span class="en">Soon</span></i></a>
+      <button class="theme" id="theme" type="button" aria-label="Light or dark mode / الوضع الفاتح أو الداكن"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
       <button class="lang" id="lang" type="button" aria-label="Switch language / تغيير اللغة"><span class="ar">EN</span><span class="en">العربية</span></button>
     </nav>
   </div>
@@ -52,7 +54,7 @@
       <h1 class="rv"><span class="ar">كل ما يحتاجه بيتك.<br><em>في مكان واحد.</em></span><span class="en">Everything your home needs.<br><em>In one place.</em></span></h1>
       <p class="lead rv"><span class="ar">السدو متجر للكهرباء والسباكة والنباتات ومنتجات أخرى، بجودة موثوقة وأسعار واضحة.</span><span class="en">Sadu is a shop for electrical, plumbing, plants and more, with reliable quality and clear prices.</span></p>
       <p class="rot rv" aria-hidden="true"><span class="rot-l"><span class="ar">تسوّق</span><span class="en">Shop</span></span>
-        <span class="rot-w"><b><img src="/assets/img/icon-bolt-cream.svg" alt="" width="22" height="22"><span class="ar">كهرباء</span><span class="en">electrical</span></b><b><img src="/assets/img/icon-drop-cream.svg" alt="" width="22" height="22"><span class="ar">سباكة</span><span class="en">plumbing</span></b><b><img src="/assets/img/icon-leaf-cream.svg" alt="" width="22" height="22"><span class="ar">نباتات</span><span class="en">plants</span></b></span></p>
+        <span class="rot-w"><b><i class="ico ico-bolt" style="--i:22px" aria-hidden="true"></i><span class="ar">كهرباء</span><span class="en">electrical</span></b><b><i class="ico ico-drop" style="--i:22px" aria-hidden="true"></i><span class="ar">سباكة</span><span class="en">plumbing</span></b><b><i class="ico ico-leaf" style="--i:22px" aria-hidden="true"></i><span class="ar">نباتات</span><span class="en">plants</span></b></span></p>
       <div class="cta rv">
         <a class="btn btn-main" href="#categories"><span class="ar">تصفّح الأقسام</span><span class="en">Explore categories</span></a>
         <a class="btn btn-line" id="hero-shop" href="#shop"><span class="ar">المتجر قريباً</span><span class="en">Shop · coming soon</span></a>
@@ -61,9 +63,9 @@
     <div class="hero-art" aria-hidden="true">
       <div class="frame">
         <svg class="mark" viewBox="0 0 1026 1000" role="img"><path class="mu" d="M663.0 0 H336.0 A336.0 336.0 0 0 0 336.0 672.0 H363.0 V478.0 A150.0 150.0 0 0 1 513.0 328.0 H663.0 Z"/><path class="ml" d="M363.0 1000.0 H690.0 A336.0 336.0 0 0 0 690.0 328.0 H663.0 V522.0 A150.0 150.0 0 0 1 513.0 672.0 H363.0 Z"/></svg>
-        <span class="chip c1"><img src="/assets/img/icon-bolt-cream.svg" alt="" width="26" height="26"><span class="ar">كهرباء</span><span class="en">Electrical</span></span>
-        <span class="chip c2"><img src="/assets/img/icon-drop-cream.svg" alt="" width="26" height="26"><span class="ar">سباكة</span><span class="en">Plumbing</span></span>
-        <span class="chip c3"><img src="/assets/img/icon-leaf-cream.svg" alt="" width="26" height="26"><span class="ar">نباتات</span><span class="en">Plants</span></span>
+        <span class="chip c1"><i class="ico ico-bolt" style="--i:26px" aria-hidden="true"></i><span class="ar">كهرباء</span><span class="en">Electrical</span></span>
+        <span class="chip c2"><i class="ico ico-drop" style="--i:26px" aria-hidden="true"></i><span class="ar">سباكة</span><span class="en">Plumbing</span></span>
+        <span class="chip c3"><i class="ico ico-leaf" style="--i:26px" aria-hidden="true"></i><span class="ar">نباتات</span><span class="en">Plants</span></span>
       </div>
     </div>
   </div>
@@ -75,15 +77,15 @@
   <div class="wrap">
     <div class="sh rv"><h2><span class="ar">أقسامنا</span><span class="en">Our categories</span></h2><p><span class="ar">ثلاثة أقسام رئيسية لكل ما يحتاجه المنزل والمشروع، ونضيف الجديد باستمرار.</span><span class="en">Three main departments for everything a home or project needs, with new items added regularly.</span></p></div>
     <div class="cards">
-      <article class="card rv"><span class="num">01 /</span><img src="/assets/img/icon-bolt-cream.svg" alt="" width="52" height="52">
+      <article class="card rv"><span class="num">01 /</span><i class="ico ico-bolt" style="--i:52px" aria-hidden="true"></i>
         <h3><span class="ar">كهرباء</span><span class="en">Electrical</span></h3>
         <p><span class="ar">كل ما تحتاجه للتمديدات والإنارة في المنزل والمشاريع.</span><span class="en">Everything for wiring and lighting, at home and on projects.</span></p>
         <ul class="tags"><li><span class="ar">لمبات وإنارة</span><span class="en">Bulbs & lighting</span></li><li><span class="ar">كيابل وأسلاك</span><span class="en">Cables & wires</span></li><li><span class="ar">مفاتيح ومقابس</span><span class="en">Switches & sockets</span></li><li><span class="ar">قواطع كهربائية</span><span class="en">Circuit breakers</span></li><li><span class="ar">وصلات كهرباء</span><span class="en">Extension cords</span></li><li><span class="ar">أدوات كهربائية</span><span class="en">Electrical tools</span></li></ul></article>
-      <article class="card rv"><span class="num">02 /</span><img src="/assets/img/icon-drop-cream.svg" alt="" width="52" height="52">
+      <article class="card rv"><span class="num">02 /</span><i class="ico ico-drop" style="--i:52px" aria-hidden="true"></i>
         <h3><span class="ar">سباكة</span><span class="en">Plumbing</span></h3>
         <p><span class="ar">مواسير ووصلات وأدوات للسباكة من الإصلاح السريع إلى المشاريع الكاملة.</span><span class="en">Pipes, fittings and tools, from a quick repair to a full job.</span></p>
         <ul class="tags"><li><span class="ar">مواسير ووصلات</span><span class="en">Pipes & fittings</span></li><li><span class="ar">خلاطات وحنفيات</span><span class="en">Taps & mixers</span></li><li><span class="ar">محابس وموصلات</span><span class="en">Valves & connectors</span></li><li><span class="ar">خراطيم</span><span class="en">Hoses</span></li><li><span class="ar">مواد عزل وأشرطة</span><span class="en">Sealants & tapes</span></li><li><span class="ar">أدوات سباكة</span><span class="en">Plumbing tools</span></li></ul></article>
-      <article class="card rv"><span class="num">03 /</span><img src="/assets/img/icon-leaf-cream.svg" alt="" width="52" height="52">
+      <article class="card rv"><span class="num">03 /</span><i class="ico ico-leaf" style="--i:52px" aria-hidden="true"></i>
         <h3><span class="ar">نباتات</span><span class="en">Plants</span></h3>
         <p><span class="ar">نباتات وأصص ومستلزمات عناية لتضيف الحياة لبيتك وحديقتك.</span><span class="en">Plants, pots and care supplies to bring your home and garden to life.</span></p>
         <ul class="tags"><li><span class="ar">نباتات داخلية</span><span class="en">Indoor plants</span></li><li><span class="ar">نباتات خارجية</span><span class="en">Outdoor plants</span></li><li><span class="ar">أصص وأحواض</span><span class="en">Pots & planters</span></li><li><span class="ar">تربة وأسمدة</span><span class="en">Soil & fertiliser</span></li><li><span class="ar">بذور</span><span class="en">Seeds</span></li><li><span class="ar">أدوات حدائق</span><span class="en">Garden tools</span></li></ul></article>
@@ -131,7 +133,7 @@
 
 <section class="shopband" id="shop">
   <div class="wrap shop-in rv">
-    <img src="/assets/img/mark-cream.svg" alt="" width="84" height="82" aria-hidden="true">
+    <i class="ico ico-mark" aria-hidden="true"></i>
     <div><h2><span class="ar">المتجر الإلكتروني قريباً</span><span class="en">Our online shop is coming soon</span></h2>
     <p><span class="ar">نجهّز متجرنا لتطلب منتجات السدو وتصلك أينما كنت. تواصل معنا لنخبرك عند الافتتاح.</span><span class="en">We are getting our shop ready so you can order from Sadu wherever you are. Contact us and we will tell you when it opens.</span></p></div>
     <a class="btn btn-main" id="shop-cta2" href="#contact"><span class="ar">تواصل معنا</span><span class="en">Contact us</span></a>
@@ -161,7 +163,7 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot-top">
-      <div class="foot-b"><img src="/assets/img/logo-horizontal-cream.svg" alt="السدو Sadu" width="132" height="44" loading="lazy">
+      <div class="foot-b"><img class="lg-d" src="/assets/img/logo-horizontal-cream.svg" alt="السدو Sadu" width="132" height="44" loading="lazy"><img class="lg-l" src="/assets/img/logo-horizontal-color.svg" alt="السدو Sadu" width="132" height="44" loading="lazy">
         <p><span class="ar">السدو، متجر للكهرباء والسباكة والنباتات في المملكة العربية السعودية.</span><span class="en">Sadu, a shop for electrical, plumbing and plants in Saudi Arabia.</span></p>
         <p class="ops"><span class="ar">تُشغّل السدو <a href="https://kzarco.com/">شركة الخزينة الريادية لتقنية المعلومات (شخص واحد)</a>، المملكة العربية السعودية.</span><span class="en">Sadu is operated by <a href="https://kzarco.com/">Alkhazinah Alriyadiyah Company For Information Technology Shakhs Wahid</a>, Saudi Arabia.</span></p></div>
       <nav class="foot-n" aria-label="KZARCO"><p class="foot-h"><span class="ar">زوروا أعمالنا الأخرى</span><span class="en">Visit our other businesses</span></p>
@@ -172,6 +174,6 @@
     <p class="foot-l"><span class="ar">السجل التجاري 4030528659 · المملكة العربية السعودية ·</span><span class="en">Commercial Registration (CR) 4030528659 · Saudi Arabia ·</span> <span dir="ltr">© <span id="yr">2026</span> Sadu</span></p>
   </div>
 </footer>
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

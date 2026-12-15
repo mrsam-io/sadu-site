@@ -23,7 +23,7 @@ var SADU = {
   // scrolling product strip (two copies for a seamless loop)
   var words = [['لمبات إنارة', 'LED bulbs'], ['كيابل وأسلاك', 'Cables & wires'], ['مفاتيح ومقابس', 'Switches & sockets'], ['مواسير ووصلات', 'Pipes & fittings'], ['خلاطات', 'Taps & mixers'], ['محابس', 'Valves'], ['نباتات داخلية', 'Indoor plants'], ['أصص', 'Pots'], ['بذور وتربة', 'Seeds & soil'], ['أدوات', 'Tools']],
     ico = ['bolt', 'drop', 'leaf'], strip = '';
-  for (var r = 0; r < 2; r++) words.forEach(function (w, i) { strip += '<span><span class="ar">' + w[0] + '</span><span class="en">' + w[1] + '</span><img src="/assets/img/icon-' + ico[i % 3] + '-cream.svg" alt=""></span>'; });
+  for (var r = 0; r < 2; r++) words.forEach(function (w, i) { strip += '<span><span class="ar">' + w[0] + '</span><span class="en">' + w[1] + '</span><i class="ico ico-' + ico[i % 3] + '"></i></span>'; });
   d.getElementById('marq').innerHTML = strip;
 
   // reveal on scroll
@@ -34,7 +34,7 @@ var SADU = {
   } else rv.forEach(function (el) { el.classList.add('in'); });
 
   // soft glow that follows the mouse on cards
-  d.querySelectorAll('.card').forEach(function (c) {
+  if (matchMedia('(hover:hover)').matches) d.querySelectorAll('.card').forEach(function (c) {
     c.addEventListener('pointermove', function (e) { var b = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - b.left) + 'px'); c.style.setProperty('--my', (e.clientY - b.top) + 'px'); });
   });
 
@@ -61,19 +61,12 @@ var SADU = {
   if (SADU.PHONE && !SADU.SHOP_URL && !SADU.WHATSAPP) { var c = d.getElementById('shop-cta'); if (c) c.href = 'mailto:' + SADU.EMAIL + '?subject=Sadu'; }
   if (SADU.WHATSAPP && !SADU.SHOP_URL) { ['shop-cta', 'shop-cta2'].forEach(function (id) { var a = d.getElementById(id); if (a) a.href = 'https://wa.me/' + SADU.WHATSAPP; }); }
 
-  // background: slowly drifting network of dots
-  var cv = d.getElementById('bg'), cx = cv.getContext('2d'), W, H, P = [], N = 46, run = !reduce;
-  function size() { var r = devicePixelRatio || 1; W = innerWidth; H = innerHeight; cv.width = W * r; cv.height = H * r; cx.setTransform(r, 0, 0, r, 0, 0); }
-  function init() { P = []; for (var i = 0; i < N; i++) P.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25 }); }
-  function draw() {
-    cx.clearRect(0, 0, W, H);
-    for (var i = 0; i < N; i++) {
-      var a = P[i]; a.x += a.vx; a.y += a.vy; if (a.x < 0 || a.x > W) a.vx *= -1; if (a.y < 0 || a.y > H) a.vy *= -1;
-      for (var j = i + 1; j < N; j++) { var b = P[j], dx = a.x - b.x, dy = a.y - b.y, dist = Math.sqrt(dx * dx + dy * dy); if (dist < 150) { cx.strokeStyle = 'rgba(217,201,184,' + (.16 * (1 - dist / 150)) + ')'; cx.lineWidth = 1; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); } }
-      cx.fillStyle = 'rgba(224,72,91,.55)'; cx.beginPath(); cx.arc(a.x, a.y, 1.8, 0, 6.3); cx.fill();
-    }
-    if (run) requestAnimationFrame(draw);
-  }
-  size(); init(); draw(); addEventListener('resize', function () { size(); init(); if (!run) draw(); });
-  d.addEventListener('visibilitychange', function () { run = !reduce && !d.hidden; if (run) draw(); });
+  // light / dark mode (the page already picked one before it painted)
+  var tb = d.getElementById('theme'), tc = d.querySelector('meta[name=theme-color]');
+  tb.onclick = function () {
+    var t = h.dataset.theme === 'light' ? 'dark' : 'light';
+    h.classList.add('tt'); h.dataset.theme = t; tc.content = t === 'light' ? '#F8F4ED' : '#0B0809';
+    try { localStorage.setItem('theme', t); } catch (e) {}
+    setTimeout(function () { h.classList.remove('tt'); }, 450);
+  };
 })();
