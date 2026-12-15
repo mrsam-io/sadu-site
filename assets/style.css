@@ -126,11 +126,6 @@ h2{font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0;font-weight:800}
 .pillars li{padding:30px 26px;border-inline-end:1px solid var(--ln);transition:background .3s}.pillars li:last-child{border:0}.pillars li:hover{background:rgba(122,13,26,.18)}
 .n{display:block;font-size:.85rem;font-weight:800;color:var(--b2);letter-spacing:.1em;margin-bottom:34px;font-variant-numeric:tabular-nums}
 .pillars h3{margin:0 0 8px;font-size:1.2rem}.pillars p{margin:0;color:var(--mu);font-size:.95rem}
-/* family */
-.fam-g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.fam-c{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:200px;padding:30px;background:#0B0B0F;border:1px solid var(--ln);border-radius:20px;text-decoration:none;text-align:center;transition:transform .3s,border-color .3s}
-a.fam-c:hover{transform:translateY(-5px);border-color:rgba(217,201,184,.45)}
-.fam-c img{width:auto;max-height:64px}.fam-c small{color:var(--mu);font-size:.85rem}.fam-me{border-color:var(--b2);background:linear-gradient(160deg,rgba(122,13,26,.5),#120D0E)}
 /* contact */
 .contact{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .contact li{background:linear-gradient(180deg,var(--sf),var(--bg2));border:1px solid var(--ln);border-radius:20px;padding:28px;transition:transform .3s,border-color .3s}
