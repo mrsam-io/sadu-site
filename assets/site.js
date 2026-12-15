@@ -14,11 +14,10 @@ var SADU = {
   var saved; try { saved = localStorage.getItem('lang'); } catch (e) {}
   setLang(saved || 'ar');
   d.getElementById('lang').onclick = function () { setLang(h.lang === 'ar' ? 'en' : 'ar'); };
-  var nav = d.getElementById('nav'), bg = d.getElementById('burger'), top = d.getElementById('top');
+  var nav = d.getElementById('nav'), bg = d.getElementById('burger');
   bg.onclick = function () { var o = nav.classList.toggle('open'); bg.setAttribute('aria-expanded', o); };
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) { nav.classList.remove('open'); bg.setAttribute('aria-expanded', false); } });
   d.getElementById('yr').textContent = new Date().getFullYear();
-  function onScroll() { top.classList.toggle('scrolled', scrollY > 12); } onScroll(); addEventListener('scroll', onScroll, { passive: true });
 
   // scrolling product strip (two copies for a seamless loop)
   var words = [['لمبات إنارة', 'LED bulbs'], ['كيابل وأسلاك', 'Cables & wires'], ['مفاتيح ومقابس', 'Switches & sockets'], ['مواسير ووصلات', 'Pipes & fittings'], ['خلاطات', 'Taps & mixers'], ['محابس', 'Valves'], ['نباتات داخلية', 'Indoor plants'], ['أصص', 'Pots'], ['بذور وتربة', 'Seeds & soil'], ['أدوات', 'Tools']],
