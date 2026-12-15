@@ -139,7 +139,7 @@ h2{font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0;font-weight:800}
 .foot{border-top:1px solid var(--ln);background:rgba(11,8,9,.92);padding:48px 0 34px}
 .foot-top{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap}
 .foot-b{max-width:560px}.foot-b img{display:block;height:44px;width:auto;margin-bottom:14px}.foot-b p{margin:0 0 10px;color:var(--mu);font-size:.95rem}.foot-b a{color:var(--c)}
-.foot-n{display:flex;gap:22px;flex-wrap:wrap;align-self:flex-start}.foot-n a{text-decoration:none;color:var(--mu);font-weight:600}.foot-n a:hover{color:var(--c)}
+.foot-n{display:flex;flex-direction:column;gap:14px;align-self:flex-start;min-width:240px}.foot-h{margin:0;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}.foot-n a{display:block;text-decoration:none;color:var(--mu);line-height:1.4}.foot-n a b{display:block;color:var(--c);font-weight:700}.foot-n a small{font-size:.85rem}.foot-n a:hover b{text-decoration:underline}
 .foot-l{margin:30px 0 0;padding-top:20px;border-top:1px solid var(--ln);color:var(--mu);font-size:.85rem}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
