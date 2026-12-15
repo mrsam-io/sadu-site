@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alsadu.co/sitemap.xml
