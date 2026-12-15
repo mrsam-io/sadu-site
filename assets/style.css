@@ -125,7 +125,7 @@ h2{font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0;font-weight:800}
 .shopband h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:6px}.shopband p{margin:0;color:var(--mu)}
 .shopband .btn-main{box-shadow:none}
 /* pillars */
-.pillars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--ln);border-radius:20px;overflow:hidden;background:rgba(18,13,14,.7)}
+.pillars{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--ln);border-radius:20px;overflow:hidden;background:rgba(18,13,14,.7)}
 .pillars li{padding:30px 26px;border-inline-end:1px solid var(--ln);transition:background .3s}.pillars li:last-child{border:0}.pillars li:hover{background:rgba(122,13,26,.18)}
 .n{display:block;font-size:.85rem;font-weight:800;color:var(--b2);letter-spacing:.1em;margin-bottom:34px;font-variant-numeric:tabular-nums}
 .pillars h3{margin:0 0 8px;font-size:1.2rem}.pillars p{margin:0;color:var(--mu);font-size:.95rem}
@@ -148,7 +148,7 @@ h2{font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0;font-weight:800}
 @media(max-width:940px){
  .hero{padding-top:28px}.hero-in,.app-in{grid-template-columns:1fr}.hero-art{margin-top:18px}.frame{width:min(72%,290px)}
  .cards,.fam-g{grid-template-columns:1fr}.facts-g{grid-template-columns:1fr 1fr}.facts-g>div:nth-child(2){border-inline-end:0}.facts-g>div:nth-child(-n+2){border-bottom:1px solid var(--ln)}
- .pillars{grid-template-columns:1fr 1fr}.pillars li:nth-child(2){border-inline-end:0}.pillars li:nth-child(-n+2){border-bottom:1px solid var(--ln)}
+ .pillars{grid-template-columns:1fr}.pillars li{border-inline-end:0!important;border-bottom:1px solid var(--ln)}.pillars li:last-child{border-bottom:0}
  .sh{grid-template-columns:1fr;gap:10px}.sec{padding:64px 0}
  .burger{display:inline-block}.nav{display:none;position:absolute;inset-inline:0;top:76px;background:rgba(11,8,9,.98);border-block:1px solid var(--ln);flex-direction:column;align-items:stretch;padding:18px 24px 24px;gap:14px}.nav.open{display:flex}.shoptab{justify-content:center}
  .c1{inset-inline-start:-2%}.c2{inset-inline-end:-2%}
