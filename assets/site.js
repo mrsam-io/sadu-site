@@ -39,7 +39,7 @@ var SADU = {
 
   // shop address: once set, every shop button goes straight there
   if (SADU.SHOP_URL) {
-    ['shoptab', 'hero-shop', 'shop-cta', 'shop-cta2'].forEach(function (id) { var a = d.getElementById(id); if (a) a.href = SADU.SHOP_URL; });
+    ['shoptab', 'shoptab2', 'hero-shop', 'shop-cta', 'shop-cta2'].forEach(function (id) { var a = d.getElementById(id); if (a) a.href = SADU.SHOP_URL; });
     var s = d.querySelector('.soon'); if (s) s.remove();
     d.getElementById('hero-shop').innerHTML = '<span class="ar">تسوّق الآن</span><span class="en">Shop now</span>';
     d.getElementById('shop-cta').innerHTML = '<span class="ar">افتح المتجر</span><span class="en">Open the shop</span>';

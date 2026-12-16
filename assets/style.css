@@ -157,3 +157,7 @@ h2{font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0;font-weight:800}
 .ico-mark{-webkit-mask-image:url(img/mark-cream.svg);mask-image:url(img/mark-cream.svg)}
 .tt,.tt *{transition:background-color .35s,color .35s,border-color .35s!important}
 .wa{position:fixed;inset-inline-end:20px;bottom:20px;z-index:15;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#25D366;box-shadow:0 10px 26px -8px rgba(0,0,0,.5);transition:transform .2s}.wa:hover{transform:translateY(-3px) scale(1.05)}.wa svg{width:30px;height:30px;fill:#fff}
+
+.tools .shoptab{height:40px;padding:0 16px!important;font-size:14px;text-decoration:none;white-space:nowrap}
+@media(min-width:941px){.nav .shoptab{display:none}}
+@media(max-width:940px){.tools .shoptab{display:none}}
